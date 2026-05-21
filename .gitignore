@@ -1,0 +1,14 @@
+# Fichiers compiles Java
+*.class
+
+# IDE
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+*.prefs
+
+# OS
+.DS_Store
+Thumbs.db
