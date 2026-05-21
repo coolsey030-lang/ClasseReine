@@ -1,5 +1,4 @@
 class Queen extends Piece {
-    @Override
     boolean isValidMove(Position newPosition) {
         if (!super.isValidMove(newPosition)) {
             return false;
